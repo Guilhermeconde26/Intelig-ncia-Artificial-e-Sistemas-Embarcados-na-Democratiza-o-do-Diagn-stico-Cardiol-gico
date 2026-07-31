@@ -1,1 +1,1 @@
-# Intelig-ncia-Artificial-e-Sistemas-Embarcados-na-Democratiza-o-do-Diagn-stico-Cardiol-gico
+# Inteligencia-Artificial-e-Sistemas-Embarcados-na-Democratiza-o-do-Diagnostico-Cardiologico
